@@ -1,11 +1,11 @@
 import { Injectable } from "@angular/core";
 import { BehaviorSubject, map, tap } from "rxjs";
-import { ITask } from "../interfaces/task.interface";
-import { TaskStatusEnum } from "../enums/task-status.enum";
-import { generateUniqueIdWithTimestamp } from "../utils/generate-unique-id-with-timestamp";
+import { TaskStatusEnum } from "../../domain/tasks/enums/task-status.enum";
+import { generateUniqueIdWithTimestamp } from "../../shared/utils/generate-unique-id-with-timestamp";
 import { ITaskFormControls } from "../interfaces/task-form-controls.interface";
-import { TaskStatus } from "../types/task-status";
-import { IComment } from "../interfaces/comment.interface";
+import { IComment } from "../../domain/tasks/interfaces/comment.interface";
+import { ITask } from "../../domain/tasks/interfaces/task.interface";
+import { TaskStatus } from "../../domain/tasks/types/task-status";
 
 @Injectable({
     providedIn: "root"
