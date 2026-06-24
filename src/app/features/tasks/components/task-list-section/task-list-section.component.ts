@@ -1,6 +1,5 @@
 import { Component, inject } from '@angular/core';
-import { TaskCardComponent } from "../task-card/task-card.component";
-import { TaskService } from '../../services/task.service';
+import { TaskService } from '../../../../core/services/task.service';
 import {
   CdkDragDrop,
   CdkDrag,
@@ -9,9 +8,10 @@ import {
   transferArrayItem,
 } from '@angular/cdk/drag-drop'
 import { AsyncPipe, JsonPipe } from '@angular/common';
-import { ITask } from '../../interfaces/task.interface';
-import { TaskStatus } from '../../types/task-status';
-import { TaskStatusEnum } from '../../enums/task-status.enum';
+import { TaskStatusEnum } from '../../../../domain/tasks/enums/task-status.enum';
+import { TaskCardComponent } from '../task-card/task-card.component';
+import { ITask } from '../../../../domain/tasks/interfaces/task.interface';
+import { TaskStatus } from '../../../../domain/tasks/types/task-status';
 
 @Component({
   selector: 'app-task-list-section',
